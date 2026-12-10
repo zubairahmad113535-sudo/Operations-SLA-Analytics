@@ -1,4 +1,4 @@
-# Operations-SLA-Analytics
+
 # Customer Support Tickets Analysis (SQL + Power BI)
 
 An end-to-end analysis of 4,000 customer support tickets from a software company. I used **MySQL** to validate and analyze the data, and **Power BI** to build an operations dashboard on response time, resolution time, customer satisfaction, and backlog.
@@ -163,6 +163,5 @@ Both pages have slicers for Priority, Channel, Queue, and Opened date.
 
 **Zubair** — Business Economics graduate and aspiring data analyst.
 
-- LinkedIn: add link here 
-- GitHub: add link here
-- Email: add email here  zubair113535@gmail.com
+- LinkedIn:  https://lnkd.in/p/dPgy2N-y
+- Email:  zubair113535@gmail.com
